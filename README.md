@@ -3,7 +3,7 @@
 I'm a Computer Science graduate from **Northampton Community College**. My primary programming language is **C++**, and I'm currently expanding my skills in **Python**. I also have experience with **HTML**, **CSS**, **Visual Basic**, **SQL**, and **R**.
 
 - **Nickname**: Ray
-- **Pronouns**: He/Him
+- **Pronouns**: he/him
 
 ---
 

@@ -5,9 +5,8 @@ I'm a Computer Science graduate from **Northampton Community College**. My prima
 - **Nickname**: Ray
 - **Pronouns**: he/him
 
----
+## 🌟 Hobbies and Interests
 
-## 🌟 Hobbies & Interests
 - Reading
 - Working out
 - Gaming
@@ -15,24 +14,21 @@ I'm a Computer Science graduate from **Northampton Community College**. My prima
 - Watching YouTube
 - Studying
 
----
-
 ## 💻 Programming Languages
+
 - **C++** — Primary language
 - **Python**, **SQL**, and **R** — Currently learning
 - **HTML**, **CSS**, and **Visual Basic** — Beginner
 
----
-
 ## 🚀 What I'm Working On
+
 - Building personal projects
 - Learning Python through Codecademy
 - Reviewing previous coursework from Northampton Community College
 - Preparing for upcoming coursework
 
----
-
 ## 📫 Connect with Me
+
 - [LinkedIn](https://www.linkedin.com/in/rcastro-cs)
 - [Handshake](https://app.joinhandshake.com/profiles/raymond-castro)
 - [Codecademy](https://www.codecademy.com/profiles/moray581)

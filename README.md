@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hello, I'm Raymond 👋
 
-<!--
-**raymondcastro-hub/raymondcastro-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science graduate from **Northampton Community College**. My primary programming language is **C++**, and I'm currently expanding my skills in **Python**. I also have experience with **HTML**, **CSS**, **Visual Basic**, **SQL**, and **R**.
 
-Here are some ideas to get you started:
+- **Nickname**: Ray
+- **Pronouns**: He/Him
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌟 Hobbies & Interests
+- Reading
+- Working out
+- Gaming
+- Cooking and baking
+- Watching YouTube
+- Studying
+
+---
+
+## 💻 Programming Languages
+- **C++** — Primary language
+- **Python**, **SQL**, and **R** — Currently learning
+- **HTML**, **CSS**, and **Visual Basic** — Beginner
+
+---
+
+## 🚀 What I'm Working On
+- Building personal projects
+- Learning Python through Codecademy
+- Reviewing previous coursework from Northampton Community College
+- Preparing for upcoming coursework
+
+---
+
+## 📫 Connect with Me
+- [LinkedIn](https://www.linkedin.com/in/rcastro-cs)
+- [Handshake](https://app.joinhandshake.com/profiles/raymond-castro)
+- [Codecademy](https://www.codecademy.com/profiles/moray581)

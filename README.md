@@ -1,6 +1,6 @@
 # Hello, I'm Raymond 👋
 
-I'm a Computer Science graduate from **Northampton Community College**. My primary programming language is **C++**, and I'm currently expanding my skills in **Python**. I also have experience with **HTML**, **CSS**, **Visual Basic**, **SQL**, and **R**.
+I'm a Computer Science graduate from **Northampton Community College**. My primary programming language is **C++**, and I'm currently expanding my skills in **Python**. I also have experience with **Angular**, **HTML**, **CSS**, **Visual Basic**, **SQL**, and **R**.
 
 - **Nickname**: Ray
 - **Pronouns**: he/him
@@ -17,7 +17,7 @@ I'm a Computer Science graduate from **Northampton Community College**. My prima
 ## 💻 Programming Languages
 
 - **C++** — Primary language
-- **Python**, **SQL**, and **R** — Currently learning
+- **Angular**, **Python**, **SQL**, and **R** — Currently learning
 - **HTML**, **CSS**, and **Visual Basic** — Beginner
 
 ## 🚀 What I'm Working On
